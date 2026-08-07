@@ -1,7 +1,4 @@
 ## Hi there 👋
-
-# Hi, I'm Mouli 👋
-
 💻 Frontend Developer
 🎓 CSE Student
 🌱 Currently learning React, Node.js & DSA
