@@ -1,5 +1,4 @@
-## Hi there 👋
-💻 Frontend Developer
+
 🎓 CSE Student
 🌱 Currently learning React, Node.js & DSA
 🚀 Building projects one step at a time.
